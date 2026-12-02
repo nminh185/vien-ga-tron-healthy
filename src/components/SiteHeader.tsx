@@ -90,7 +90,7 @@ export function SiteHeader({ announcement, facebookUrl, onSelectMenuTab }: SiteH
             Thực đơn
           </Link>
           <Link href="/#menu" onClick={() => handleTabNav('balls')}>
-            Ức gà viên
+            Gà viên
           </Link>
           <Link href="/#menu" onClick={() => handleTabNav('sous_vide')}>
             Sous-vide
@@ -98,8 +98,6 @@ export function SiteHeader({ announcement, facebookUrl, onSelectMenuTab }: SiteH
           <Link href="/#menu" onClick={() => handleTabNav('combo')}>
             Combo
           </Link>
-          <Link href="/#cach-ham">Cách dùng</Link>
-          <Link href="/#faq">Hỏi đáp</Link>
         </nav>
       </header>
     </>
