@@ -5,7 +5,6 @@ import Link from 'next/link';
 import {
   CheckCircle2,
   Clock,
-  Eye,
   Facebook,
   Flame,
   Gift,
@@ -156,7 +155,7 @@ function ProductCard({
           <div className="product-actions">
             <button
               type="button"
-              className="btn btn-primary btn-sm"
+              className="btn btn-primary btn-sm btn-full"
               disabled={isOut}
               onClick={() =>
                 addItem({
@@ -177,18 +176,9 @@ function ProductCard({
               ) : (
                 <>
                   <span className="add-label-full">Thêm vào giỏ</span>
-                  <span className="add-label-short">Thêm</span>
+                  <span className="add-label-short">Thêm vào giỏ</span>
                 </>
               )}
-            </button>
-            <button
-              type="button"
-              className="quickview-btn"
-              onClick={() => onQuickView(product)}
-              aria-label={`Xem dinh dưỡng ${product.name}`}
-              title="Xem thành phần & Macro"
-            >
-              <Eye size={16} />
             </button>
           </div>
         </div>
