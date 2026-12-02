@@ -352,8 +352,18 @@ export function CheckoutClient({ settings }: CheckoutClientProps) {
                     <div style={{ fontSize: '0.9rem' }}>
                       <div>Ngân hàng: <strong>{confirmation.bankInfo.bankName}</strong></div>
                       <div>Chủ tài khoản: <strong>{confirmation.bankInfo.accountName}</strong></div>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 4 }}>
-                        Số tài khoản: <strong>{confirmation.bankInfo.accountNo}</strong>
+                      <div
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          flexWrap: 'wrap',
+                          gap: 8,
+                          marginTop: 4,
+                        }}
+                      >
+                        <span>
+                          Số tài khoản: <strong>{confirmation.bankInfo.accountNo}</strong>
+                        </span>
                         <button
                           type="button"
                           className="variant-pill"
@@ -362,8 +372,18 @@ export function CheckoutClient({ settings }: CheckoutClientProps) {
                           <Copy size={12} /> Copy
                         </button>
                       </div>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 4 }}>
-                        Nội dung CK: <strong>{confirmation.bankInfo.transferContent}</strong>
+                      <div
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          flexWrap: 'wrap',
+                          gap: 8,
+                          marginTop: 4,
+                        }}
+                      >
+                        <span>
+                          Nội dung CK: <strong>{confirmation.bankInfo.transferContent}</strong>
+                        </span>
                         <button
                           type="button"
                           className="variant-pill"
@@ -797,6 +817,7 @@ export function CheckoutClient({ settings }: CheckoutClientProps) {
                     placeholder="Nhập mã ưu đãi..."
                     style={{
                       flex: 1,
+                      minWidth: 0,
                       border: '2px solid var(--ink)',
                       padding: '9px 12px',
                       fontSize: '0.9rem',

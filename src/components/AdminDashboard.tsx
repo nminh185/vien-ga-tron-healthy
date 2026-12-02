@@ -478,7 +478,7 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                   ))}
                 </select>
 
-                <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
+                <div style={{ position: 'relative', display: 'flex', alignItems: 'center', flex: '1 1 200px', minWidth: 0 }}>
                   <input
                     type="search"
                     value={searchQuery}
@@ -487,7 +487,9 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                     style={{
                       border: '2px solid var(--ink)',
                       padding: '9px 12px',
-                      width: 260,
+                      width: '100%',
+                      maxWidth: 280,
+                      minWidth: 0,
                       background: 'var(--white)',
                     }}
                   />

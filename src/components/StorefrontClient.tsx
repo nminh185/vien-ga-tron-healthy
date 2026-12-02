@@ -114,7 +114,10 @@ function ProductCard({
           </span>
         )}
         <span className="product-protein-tag">
-          ~{product.macros.protein}g Protein / {product.macros.serving}
+          <span className="protein-full">
+            ~{product.macros.protein}g Protein / {product.macros.serving}
+          </span>
+          <span className="protein-short">~{product.macros.protein}g Protein</span>
         </span>
       </div>
 
