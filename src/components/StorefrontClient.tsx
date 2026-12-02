@@ -169,7 +169,14 @@ function ProductCard({
               }
             >
               <ShoppingBag size={15} />
-              {isOut ? 'Tạm hết hàng' : 'Thêm vào giỏ'}
+              {isOut ? (
+                'Hết hàng'
+              ) : (
+                <>
+                  <span className="add-label-full">Thêm vào giỏ</span>
+                  <span className="add-label-short">Thêm</span>
+                </>
+              )}
             </button>
             <button
               type="button"

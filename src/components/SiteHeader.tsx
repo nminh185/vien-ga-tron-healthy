@@ -80,11 +80,27 @@ export function SiteHeader({ announcement, facebookUrl, onSelectMenuTab }: SiteH
               aria-label={`Mở giỏ hàng, hiện có ${totalCount} món`}
             >
               <ShoppingBag size={18} />
-              <span>Giỏ hàng</span>
+              <span className="cart-trigger-label">Giỏ hàng</span>
               <span className="cart-badge">{totalCount}</span>
             </button>
           </div>
         </div>
+        <nav className="mobile-quick-nav" aria-label="Điều hướng nhanh trên di động">
+          <Link href="/#menu" onClick={() => handleTabNav('all')}>
+            Thực đơn
+          </Link>
+          <Link href="/#menu" onClick={() => handleTabNav('balls')}>
+            Ức gà viên
+          </Link>
+          <Link href="/#menu" onClick={() => handleTabNav('sous_vide')}>
+            Sous-vide
+          </Link>
+          <Link href="/#menu" onClick={() => handleTabNav('combo')}>
+            Combo
+          </Link>
+          <Link href="/#cach-ham">Cách dùng</Link>
+          <Link href="/#faq">Hỏi đáp</Link>
+        </nav>
       </header>
     </>
   );
