@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {
   CheckCircle2,
   Clock,
+  Dumbbell,
   Facebook,
   Flame,
   Gift,
@@ -295,7 +296,51 @@ export function StorefrontClient({ products, settings }: StorefrontClientProps) 
         {/* ==================== SOUSFEED-INSPIRED STATEMENT BLOCK ==================== */}
         <section className="statement-band" aria-label="Cam kết chất lượng">
           <div className="statement-watermark" aria-hidden="true">
-            <Zap strokeWidth={1.5} />
+            <svg
+              viewBox="0 0 240 240"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              {/* Flexed gymmer bicep silhouette */}
+              <path
+                d="M72 48 C84 44 98 50 100 62 C102 72 96 80 87 83 L86 92 C86 108 90 124 98 136 C106 106 136 92 162 104 C178 111 186 125 190 138 C202 142 212 152 212 168 C212 186 196 198 174 198 L74 198 C50 198 36 182 38 158 L44 86 C45 64 56 52 72 48 Z"
+                fill="currentColor"
+                fillOpacity="0.34"
+                stroke="currentColor"
+                strokeWidth="9"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {/* Clenched fist knuckle lines */}
+              <path
+                d="M64 68 L88 66 M68 79 L88 78"
+                stroke="currentColor"
+                strokeWidth="7"
+                strokeLinecap="round"
+              />
+              {/* Bicep peak muscle contour */}
+              <path
+                d="M112 144 C118 122 142 114 162 126 C170 131 174 138 176 146"
+                stroke="currentColor"
+                strokeWidth="8"
+                strokeLinecap="round"
+              />
+              {/* Forearm & wrist definition */}
+              <path
+                d="M52 154 C62 166 78 170 96 164"
+                stroke="currentColor"
+                strokeWidth="7"
+                strokeLinecap="round"
+              />
+              {/* Power flex lines above bicep */}
+              <path
+                d="M138 78 L144 62 M162 84 L176 72 M116 84 L108 70"
+                stroke="currentColor"
+                strokeWidth="7"
+                strokeLinecap="round"
+              />
+            </svg>
           </div>
           <div className="wrap">
             <div className="statement-lines">
@@ -308,7 +353,7 @@ export function StorefrontClient({ products, settings }: StorefrontClientProps) 
             </div>
             <div className="statement-cta">
               <a href="#menu" className="btn btn-primary" onClick={() => jumpToMenuTab('all')}>
-                Đặt ngay hôm nay ⚡
+                <Dumbbell size={18} /> Đặt ngay hôm nay
               </a>
               <Link href="/checkout" className="btn btn-dark">
                 Đi tới thanh toán
@@ -322,7 +367,7 @@ export function StorefrontClient({ products, settings }: StorefrontClientProps) 
           <div className="marquee-track">
             {Array.from({ length: 6 }).map((_, idx) => (
               <span key={idx}>
-                ⚡ 100% THỊT GÀ TƯƠI KHÔNG CHẤT BẢO QUẢN &nbsp;·&nbsp; MUA 5 KG TẶNG 500 G &nbsp;·&nbsp; MUA 9 KG TẶNG 1 KG &nbsp;·&nbsp; GIAO LẠNH TP.HCM &nbsp;·&nbsp; MÃ WELCOME10 GIẢM 10%
+                💪 100% THỊT GÀ TƯƠI KHÔNG CHẤT BẢO QUẢN &nbsp;·&nbsp; MUA 5 KG TẶNG 500 G &nbsp;·&nbsp; MUA 9 KG TẶNG 1 KG &nbsp;·&nbsp; GIAO LẠNH TP.HCM &nbsp;·&nbsp; MÃ WELCOME10 GIẢM 10%
               </span>
             ))}
           </div>

@@ -493,13 +493,13 @@ textarea {
   display: grid;
   place-items: center;
   pointer-events: none;
-  opacity: 0.14;
+  opacity: 0.42;
 }
 
 .statement-watermark svg {
-  width: min(360px, 75vw);
+  width: min(440px, 84vw);
   height: auto;
-  color: var(--brand-blue);
+  color: var(--amber);
 }
 
 .statement-lines {
